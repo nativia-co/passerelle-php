@@ -1,0 +1,26 @@
+{
+    "name": "nativia/passerelle",
+    "description": "PHP client for Passerelle, the open source API for mobile money in Africa: MTN MoMo, Orange Money, Wave, M-Pesa and more.",
+    "version": "0.2.0",
+    "license": "Apache-2.0",
+    "type": "library",
+    "keywords": ["mobile money", "momo", "orange money", "wave", "mpesa", "payments", "africa"],
+    "homepage": "https://github.com/nativia-co/passerelle",
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5 || ^12.0 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": { "Nativia\\Passerelle\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Nativia\\Passerelle\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit --display-all-issues --fail-on-warning tests"
+    }
+}
