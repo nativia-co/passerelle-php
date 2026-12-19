@@ -1,3 +1,7 @@
+## 0.5.2
+
+- First version on Packagist: `composer require nativia/passerelle`. From now on the PHP client has the same version as the rest of Passerelle and is published with it.
+
 ## 0.2.0
 
 - First preview: every call of the API, generated from `spec/openapi.yaml`, typed errors that keep the idempotency key, and `Webhook::parse` to check and read signed webhooks.

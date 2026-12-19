@@ -8,12 +8,7 @@ With Laravel, use [the Laravel package](https://github.com/nativia-co/passerelle
 
 ## Install
 
-Not on Packagist yet. Until then, install it from a clone of this repository:
-
 ```bash
-git clone https://github.com/nativia-co/passerelle.git
-cd my-app
-composer config repositories.passerelle path ../passerelle/sdk/php
 composer require nativia/passerelle
 ```
 
