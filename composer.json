@@ -6,6 +6,10 @@
     "type": "library",
     "keywords": ["mobile money", "momo", "orange money", "wave", "mpesa", "payments", "africa"],
     "homepage": "https://github.com/nativia-co/passerelle",
+    "support": {
+        "issues": "https://github.com/nativia-co/passerelle/issues",
+        "source": "https://github.com/nativia-co/passerelle/tree/main/sdk/php"
+    },
     "require": {
         "php": "^8.2",
         "ext-curl": "*",

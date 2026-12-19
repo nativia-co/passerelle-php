@@ -2,7 +2,7 @@
 
 The PHP client for [Passerelle](https://github.com/nativia-co/passerelle), the open source API for mobile money in Africa: ask a customer to pay, send money, refund, and read signed webhooks. No dependency but PHP 8.2 and its cURL extension.
 
-With Laravel, use [the Laravel package](../laravel/README.md): it sets this client up and receives the webhooks for you.
+With Laravel, use [the Laravel package](https://github.com/nativia-co/passerelle/blob/main/sdk/laravel/README.md): it sets this client up and receives the webhooks for you.
 
 > **Status: preview.** The API can still change before 1.0.
 
@@ -92,7 +92,7 @@ Objects with typed, read-only properties: `Transaction` for payments, payouts an
 
 Passerelle can add an operator or a failure code without a new version of the API. A value this client does not know stays a string instead of an enum, so `$payment->status === Status::Succeeded` is always safe. Fields it does not know are in `$payment->raw`.
 
-Every call is in [`src/Operations.php`](src/Operations.php), with the same names as in [spec/openapi.yaml](../../spec/openapi.yaml).
+Every call is in [`src/Operations.php`](https://github.com/nativia-co/passerelle/blob/main/sdk/php/src/Operations.php), with the same names as in [spec/openapi.yaml](https://github.com/nativia-co/passerelle/blob/main/spec/openapi.yaml).
 
 ## Test your integration
 
