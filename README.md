@@ -73,12 +73,12 @@ try {
 match ($event->type) {
     EventType::PaymentSucceeded => deliver($event->data->reference),
     EventType::PaymentFailed, EventType::PaymentExpired => release($event->data->reference),
-    default => null, // PaymentUnconfirmed: do not deliver, do not cancel, the final event follows
+    default => null, // PaymentUnconfirmed: do not deliver, do not cancel, wait for the final event
 };
 ```
 
 - The same event can arrive more than once: handle each `$event->id` once.
-- Passerelle sends an event again after any answer but a 2xx.
+- Passerelle sends an event again when your server does not answer a 2xx within 10 seconds, for a little over an hour. An event can also be missed: when you have not heard about a transaction in time, read it with `getPayment`, `getPayout` or `getRefund`.
 - To replace a secret, pass the old and the new one in an array until the change is done.
 
 ## What you get back
