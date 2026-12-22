@@ -31,8 +31,8 @@ trait Operations
      * Usually answers `pending`: the customer confirms on their phone, then a webhook tells you
      * the final status. If the operator's answer was lost (timeout, connection cut), the payment
      * is still created with `operator_reference: null`: Passerelle asks the operator by its own id
-     * when it can, and either goes on or fails it with `operator_unavailable` once the operator
-     * confirms it never got it. When the operator cannot confirm, the payment becomes
+     * when it can, and either goes on or fails it with `operator_unavailable` if the operator still
+     * has no record of it 2 minutes after the last attempt. When the operator cannot confirm, the payment becomes
      * `unconfirmed` at its delay: do not deliver, do not cancel, wait for the final webhook.
      * A `502 operator_error` means the operator was never reached and nothing was created.
      *
