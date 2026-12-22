@@ -78,7 +78,7 @@ match ($event->type) {
 ```
 
 - The same event can arrive more than once: handle each `$event->id` once.
-- Passerelle sends an event again when your server does not answer a 2xx within 10 seconds, for a little over an hour. An event can also be missed: when you have not heard about a transaction in time, read it with `getPayment`, `getPayout` or `getRefund`.
+- Passerelle sends an event again when your server does not answer a 2xx within 10 seconds, for 72 hours. An event can still be missed, for example when your server stays down longer: when you have not heard about a transaction in time, read it with `getPayment`, `getPayout` or `getRefund`.
 - To replace a secret, pass the old and the new one in an array until the change is done.
 
 ## What you get back
