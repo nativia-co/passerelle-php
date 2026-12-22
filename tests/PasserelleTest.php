@@ -140,14 +140,15 @@ final class PasserelleTest extends TestCase
 
     public function testRefusesOtherWebhooks(): void
     {
-        $good = Webhook::sign('{}', 'whsec');
+        $now = time();
+        $good = Webhook::sign('{}', 'whsec', $now);
         $cases = [
             'no header' => ['{}', null],
             'malformed' => ['{}', 'v1=abc'],
             'changed body' => ['{"a":1}', $good],
             'other secret' => ['{}', Webhook::sign('{}', 'other')],
             'too old' => ['{}', Webhook::sign('{}', 'whsec', time() - 301)],
-            'changed time' => ['{}', preg_replace('/t=\d+/', 't=' . (time() - 1), $good)],
+            'changed time' => ['{}', preg_replace('/t=\d+/', 't=' . ($now - 1), $good)],
         ];
         foreach ($cases as $name => [$body, $header]) {
             try {
