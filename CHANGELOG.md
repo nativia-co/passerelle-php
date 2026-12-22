@@ -1,3 +1,7 @@
+## 0.5.4
+
+- Comment only: it says when a payment whose answer was lost ends as `operator_unavailable`. No change in the client.
+
 ## 0.5.3
 
 - README only: it says what webhook delivery does today. No change in the client.
