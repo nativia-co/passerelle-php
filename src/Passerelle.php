@@ -9,7 +9,7 @@ class Passerelle
 {
     use Operations;
 
-    public const VERSION = '0.5.2';
+    public const VERSION = '0.5.3';
 
     private readonly string $url;
 

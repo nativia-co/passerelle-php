@@ -1,3 +1,7 @@
+## 0.5.3
+
+- README only: it says what webhook delivery does today. No change in the client.
+
 ## 0.5.2
 
 - First version on Packagist: `composer require nativia/passerelle`. From now on the PHP client has the same version as the rest of Passerelle and is published with it.
