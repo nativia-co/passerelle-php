@@ -1,3 +1,7 @@
+## 0.6.0
+
+- README only: `passerelle start` sends a webhook again for 72 hours, instead of a little over an hour. No change in the client.
+
 ## 0.5.4
 
 - Comment only: it says when a payment whose answer was lost ends as `operator_unavailable`. No change in the client.
